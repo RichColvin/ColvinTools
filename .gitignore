@@ -1,0 +1,13 @@
+# .gitignore for colvintools.com
+#
+# Version
+#   1.0 - 27 November 2026 - Mac Finder files and editor leftovers
+
+# Mac Finder files
+.DS_Store
+._*
+
+# Editor and backup leftovers
+*~
+*.swp
+*.bak

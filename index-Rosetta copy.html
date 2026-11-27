@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ################################################### -->
+<!-- HTML5 Compliant                                     -->
+<!-- ################################################### -->
+
+<head>
+	<title>Colvin Tools</title>
+	<link rel="shortcut icon" type="image/ico" href="favicon.ico">
+	<link rel="icon" type="image/png" sizes="16x16" href="Images/favicon.png">
+</head>
+
+<body style="background-color: #E6E6E6; font: 16px Arial; hyphens: auto; hyphens: auto; ">
+
+<!-- ################################################### -->
+<!-- Code for Including Standard HTML files on the 	     -->
+<!-- server					                             -->
+<!-- ################################################### -->
+<script src="library.js"></script>
+
+<script>
+function includeHTML() {
+  var z, i, elmnt, file, xhttp;
+  /* Loop through a collection of all HTML elements: */
+  z = document.getElementsByTagName("*");
+  for (i = 0; i < z.length; i++) {
+    elmnt = z[i];
+    /*search for elements with a certain atrribute:*/
+    file = elmnt.getAttribute("w3-include-html");
+    if (file) {
+      /* Make an HTTP request using the attribute value as the file name: */
+      xhttp = new XMLHttpRequest();
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4) {
+          if (this.status == 200) {elmnt.innerHTML = this.responseText;}
+          if (this.status == 404) {elmnt.innerHTML = "Page not found.";}
+          /* Remove the attribute, and call this function once more: */
+          elmnt.removeAttribute("w3-include-html");
+          includeHTML();
+        }
+      }
+      xhttp.open("GET", file, true);
+      xhttp.send();
+      /* Exit the function: */
+      return;
+    }
+  }
+}
+</script> 
+
+<!-- ################################################### -->
+<!-- Standard horizontal rule definitions		  		 -->
+<div w3-include-html="include-SiteStandards.html"></div> 
+<script>
+includeHTML();
+</script>
+
+<!-- ################################################### -->
+<!-- Header                                              -->
+<!-- ################################################### -->
+
+<table style="width:100%; ">
+    <tr>
+        <td style="
+        		vertical-align: top; text-align: center;
+        		">
+            <a href="index.html"><IMG SRC="Images/CTLogo.png" alt="Colvin Tools Logo"  class="Image" ></a>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<!-- ################################################### -->
+<!-- Body                                                -->
+<!-- ################################################### -->
+<div style="float: right; width: 100px;
+		text-align: left; 
+        margin-left: 0px; margin-right: 5px;
+        margin-top: 0px; margin-bottom: 40px;
+        padding-left: 0px; padding-right: 0px;
+        padding-top: 0px; padding-bottom: 5px;
+        border: 0px solid darkgray; ">
+    <img src="Images/Rosetta_7px.png" alt="no image file" style="width: 100%;" />
+</div>
+
+<p class="TextXL" style="margin-top: 0; margin-bottom: 6px; color: #191970;"><b>Rosetta</b>
+
+<p style="margin-top: 0px;">The Rosetta system was developed by ornamental turners for use with a rose engine.
+
+It is designed to provide the ornamental turner a way for synchronising activities on the rose engine using stepper motors, in a manner which also assists the ornamantal turner with reducing the workload for onerous tasks.
+
+	<ul>
+		<li style="margin-bottom: 6px;"><a href="https://rosetta.colvintools.com/Rosetta_Overview.html" target="new">More information about Rosetta</a></li>
+		
+		<li style="margin-bottom: 6px;"><a href="https://rosetta.colvintools.com/" target="new">Rosetta Library</a></li>
+	</ul>
+
+<!-- ################################################### -->
+<!-- Price List                                          -->
+<!-- ################################################### -->
+
+<!-- *********************************** -->
+<!--  Kits -->
+<table style="width: 100%; border-collapse: collapse; ">
+    <tr style="vertical-align: bottom;">
+        <td style="text-align: left; width: 45%; background-color: darkblue; ">
+        	<p class="TextTableHdrLg" style="color: white;"><b>Kits</b></p>
+        </td>
+    </tr>
+</table>
+
+<!-- *********************************** -->
+<!--  Controls Kit -->
+<table style="width: 100%; border-collapse: collapse; ">
+    <tr style="vertical-align: top;">
+    	<td style="text-align: Left;">
+    		Rosetta System Kit
+    	</td>
+    	<td style="text-align: Left; width: 5px;">
+    		$
+    	</td>
+    	<td style="text-align: right; width: 50px;">
+    		TBD
+    	</td>
+    </tr>
+</table>
+
+<!-- *********************************** -->
+<!--  Controls Parts -->
+<table style="width: 100%; border-collapse: collapse; 
+		margin-top: 25px;">
+    <tr style="vertical-align: bottom;">
+        <td style="text-align: left; width: 45%; background-color: darkblue; ">
+        	<p class="TextTableHdrLg" style="color: white;"><b>Parts</b></p>
+        </td>
+    </tr>
+</table>
+    
+<table style="width: 100%; border-collapse: collapse; ">
+    <tr style="vertical-align: top;">
+    	<td style="text-align: Left;">
+    		Stepper Motor Cable
+    			<ul style="margin-top: 0; margin-bottom: 0;">
+    				<li>GX-16/4 female connectors on both ends</li>
+    				<li>2m (78.7&rdquo;) long cable</li>
+    			</ul>
+    	</td>
+    	<td style="text-align: Left; width: 5px;">
+    		$
+    	</td>
+    	<td style="text-align: right; width: 50px;">
+    		TBD
+    	</td>
+    </tr>
+
+    <tr style="vertical-align: top;">
+    	<td style="text-align: Left;">
+    		&nbsp;
+    	</td>
+    	<td style="text-align: Left;">
+    		&nbsp;
+    	</td>
+    	<td style="text-align: Left;">
+    		&nbsp;
+    	</td>
+    </tr>
+
+</table>        
+
+<!-- ################################################### -->
+<!-- Footer                                              -->
+<!-- ################################################### -->
+<div w3-include-html="include-Footer.html"></div> 
+<script>
+includeHTML();
+</script> 
+</body>
+</html>

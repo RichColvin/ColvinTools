@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ################################################### -->
+<!-- HTML5 Compliant                                     -->
+<!-- ################################################### -->
+
+<head>
+<title>Colvin Tools</title>
+<link rel="shortcut icon" type="image/ico" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="Images/favicon.png">
+</head>
+
+<body style="background-color: #E6E6E6; font: 16px Arial; hyphens: auto; ">
+
+<!-- ################################################### -->
+<!-- Code for Including Standard HTML files on the 	     -->
+<!-- server					                             -->
+<!-- ################################################### -->
+<script src="library.js"></script>
+
+<script>
+function includeHTML() {
+  var z, i, elmnt, file, xhttp;
+  /* Loop through a collection of all HTML elements: */
+  z = document.getElementsByTagName("*");
+  for (i = 0; i < z.length; i++) {
+    elmnt = z[i];
+    /*search for elements with a certain atrribute:*/
+    file = elmnt.getAttribute("w3-include-html");
+    if (file) {
+      /* Make an HTTP request using the attribute value as the file name: */
+      xhttp = new XMLHttpRequest();
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4) {
+          if (this.status == 200) {elmnt.innerHTML = this.responseText;}
+          if (this.status == 404) {elmnt.innerHTML = "Page not found.";}
+          /* Remove the attribute, and call this function once more: */
+          elmnt.removeAttribute("w3-include-html");
+          includeHTML();
+        }
+      }
+      xhttp.open("GET", file, true);
+      xhttp.send();
+      /* Exit the function: */
+      return;
+    }
+  }
+}
+</script> 
+
+<!-- ################################################### -->
+<!-- Standard horizontal rule definitions		  		 -->
+<div w3-include-html="include-SiteStandards.html"></div> 
+<script>
+includeHTML();
+</script>
+
+<!-- ################################################### -->
+<!-- Header                                              -->
+<!-- ################################################### -->
+
+<table style="width:100%; ">
+    <tr>
+        <td style="
+        		vertical-align: top; text-align: center;
+        		">
+            <a href="index.html"><IMG SRC="Images/CTLogo.png" alt="Colvin Tools Logo" class="Image" ></a>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<!-- ################################################### -->
+<!-- Body                                                -->
+<!-- ################################################### -->
+
+<h1>Goniostat for the Tormek</h1>
+
+<!-- ################################################### -->
+<!-- Price List                                          -->
+<!-- ################################################### -->
+<table style="width: 350px; float: left;   border-collapse: collapse; margin-right: 5px; margin-top: 0;">
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td colspan=2 style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price List</b></p>
+        </td>
+    </tr>
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td  style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Item</b></p>
+        </td>
+        <td style="width: 55px; 
+        		text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price</b></p>
+       	</td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            <a href="#GoniostatBase">Goniostat Base</a>
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; 100
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            <a href="#GoniostatToolHolderSet">Tool Holder Set</a>
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; &nbsp; 50
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<a href="#ToolHolderPenMill">Tool Holder for Pen Mills</a>
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; &nbsp; 50
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<a href="#GoniostatFixedBase">Fixed Base for Tool Holders (set of 4) with the 75&deg; Setup Block</a>
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; &nbsp; 75
+        </td>
+    </tr>
+</table>
+
+<p style="margin-top: 0px;">This jig is used for accurately sharpening tools at specific angles. This design works with tools which have square, rectangular, or round bars.
+
+<hr class="style1">
+
+<p>These jig parts are mostly 3D-printed as this allows me to keep the cost down.
+
+<p>The parts are shown in different colors; however all will be the same in the set delivered.
+
+<p>Prices shown do not include taxes nor shipping.
+
+<p>To order one, please send an eMail to <a href="mailto:ColvinTools@Gmail.com?Subject=Order" target="new">ColvinTools@Gmail.com</a>.
+
+<hr class="style1">
+
+<p><a href="Images/Goniostat%20User%20Manual.pdf" target="new">Instructions</a> (PDF file) for using it.
+
+
+<!-- ################################################### -->
+<!-- Base -->
+<!-- ################################################### -->
+<table style="width: 100%;"><tr><td><hr class="style3"></td></tr></table>
+<h2 id="GoniostatBase" style="margin-top: 0px; margin-bottom: 0px;">Goniostat Base</h2>
+
+<div style="float: right; width: 300px; 
+		margin-top: 0px; margin-bottom: 5px; 
+		margin-left: 5px; margin-right: 0px; 
+		border: 1px solid darkgray; 
+		padding: 5px;
+		text-align: left; 
+		">
+    <a href="ShowPicture.html?ImgNm=Images/Sharpening%20-%20Goniostat%20Jig%20-%20Base.png"><img src="Images/Sharpening%20-%20Goniostat%20Jig%20-%20Base.png" style="width: 100%;" alt="no image file"></a>
+	<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Goniostat Base</i></b></p>
+</div>
+
+<p style="margin-top: 0px;">The tools sharpened with this are outlined in the <a href="https://www.sharpeninghandbook.info/" target="new">Sharpening Handbook</a>, and includes:
+	<ul style="margin-top: 0; margin-bottom: 0;">
+		<li>Metal Lathe Tools
+			<ul style="margin-top: 0; margin-bottom: 0;">
+				<li><a href="https://www.sharpeninghandbook.info/MW-Lathe-Tools-BoringBars.html" target="new">Boring Bars</a></li>
+				<li><a href="https://www.sharpeninghandbook.info/MW-Lathe-Tools-Cutoff.html" target="new">Cutoff Tools</a></li>
+				<li><a href="https://www.sharpeninghandbook.info/MW-Lathe-Tools-Carbide.html" target="new">Single Point Cutting Tools - Cemented Carbide</a></li>
+				<li><a href="https://www.sharpeninghandbook.info/MW-Lathe-Tools-HSS.html" target="new">Single Point Cutting Tools - HSS</a></li>
+				<li><a href="https://www.sharpeninghandbook.info/MW-Lathe-Tools-Threading.html" target="new">Thread Tools</a></li>
+			</ul></li>
+		<li style="margin-top: 12px;">Rose Engine Cutters
+			<ul style="margin-top: 0; margin-bottom: 0;">
+				<li><a href="https://www.sharpeninghandbook.info/WW-RoseEngineFlyCutter-Rod.html" target="new">Round Rod Fly Cutters</a> (tool holders are needed for round cutters)
+</li>
+				<li><a href="https://www.sharpeninghandbook.info/WW-RoseEngineFixedToolCutter.html" target="new">Cutters for Fixed Tool Work</a></li>
+			</ul></li>
+	</ul> 
+
+<hr class="style1">
+
+<p>Parts included with the Goniostat Base include:
+
+	<ol type="1" style="margin-top: 0; ">
+    	<li style="margin-bottom: 12px;"><b>Base Plate</b> (shown in blue) which slides horizontally on the SVD-110 Tool Rest</li>
+    	
+    	<li style="margin-bottom: 12px;"><b>Tool Fence</b> (shown in red) which is used to set the angle for the tool against the grinding wheel.  All the screws needed for using this fence are also included.</li>
+    	
+    	<li><b>Depth Stops</b> (shown in yellow). The thinner one is used with the thinner tool holders; the thicker one with the thicker tool holders.
+    </ol>
+
+<p>The Tormek SVD-110 Tool Rest is needed to use this jig, but <span style="color: darkred;">is not included with this jig</span>.
+
+<!-- ################################################### -->
+<!-- Tool Holder Set -->
+<!-- ################################################### -->
+<table style="width: 100%;"><tr><td><hr class="style3"></td></tr></table>
+<h2 id="GoniostatToolHolderSet" style="margin-top: 0px; margin-bottom: 0px;">Tool Holder Set</h2>
+<div style="float: right; width: 250px; 
+		margin-right: 0px; margin-left: 5px;
+		margin-top: 0px; margin-bottom: 5px; 
+		padding: 5px; 
+		border: 1px solid darkgray; 
+		text-align: center; 
+		">
+    <a href="ShowPicture.html?ImgNm=Images/Sharpening%20-%20Goniostat%20Jig%20-%20Tool%20Holders.png"><img src="Images/Sharpening%20-%20Goniostat%20Jig%20-%20Tool%20Holders.png" style="width: 100%;" alt="no image file"></a>
+    <p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Tool Holder Set</i></b></p>
+</div>
+<p style="margin-top: 0px;">Parts included in the Tool Holder Set are the tool holders (shown in green) for tools with round rods.  The set screws needed for using these are included.  
+
+<p>These parts are shown separately as they are not needed when sharpening tools with square or rectangular rods.
+
+<hr class="style1">
+
+<p>The holders provided are for these rod sizes:
+
+<table>
+	<tr style="vertical-align: top;">
+		<td style="width: 250px;">
+			<ol type="a" style="margin-top: 0; ">
+				<li>0.125 inch (<sup><span style="font: 10px Arial;">1</span></sup>/<sub><span style="font: 10px Arial;">8</span></sub>&rdquo;)</li>
+				<li>0.1875 inch (<sup><span style="font: 10px Arial;">3</span></sup>/<sub><span style="font: 10px Arial;">16</span></sub>&rdquo;)</li>
+				<li>0.25 inch (<sup><span style="font: 10px Arial;">1</span></sup>/<sub><span style="font: 10px Arial;">4</span></sub>&rdquo;)</li>
+				<li>0.375 inch (<sup><span style="font: 10px Arial;">3</span></sup>/<sub><span style="font: 10px Arial;">8</span></sub>&rdquo;)</li>
+				<li>0.5 inch (<sup><span style="font: 10px Arial;">1</span></sup>/<sub><span style="font: 10px Arial;">2</span></sub>&rdquo;)</li>
+			</ol>
+		</td>
+
+		<td >
+			<ol type="a" start="6" style="margin-top: 0; ">
+				<li>6 mm</li>
+				<li>7 mm</li>
+				<li>10 mm</li>
+			</ol>
+		</td>
+	</tr>
+</table>
+
+<p>Ordering this set does not include the Goniostat Base, nor the Fixed Base set.
+
+<!-- ################################################### -->
+<!-- Tool Holder for Pen Mills -->
+<!-- ################################################### -->
+<table style="width: 100%;"><tr><td><hr class="style3"></td></tr></table>
+<h2 id="ToolHolderPenMill" style="margin-top: 0px; margin-bottom: 0px;">Tool Holder for Pen Mills</h2>
+<div style="float: right; width: 200px; 
+		margin-right: 0px; margin-left: 5px;
+		margin-top: 0px; margin-bottom: 5px; 
+		padding: 5px; 
+		border: 1px solid darkgray; 
+		text-align: center; 
+		">
+    <a href="ShowPicture.html?ImgNm=Images/Goniostat-PenMillReamerToolHolder.png"><img src="Images/Goniostat-PenMillReamerToolHolder.png" style="width: 100%;" alt="no image file"></a>
+    <p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Tool Holder for Pen Mills</i></b></p>
+</div>
+<p style="margin-top: 0px;">When sharpening a pen mill, this part will be useful. There are witness marks in the top part to help with ensuring the pen mill's cutters are aligned correctly.
+
+<p><span style="color: red;"><b>Note:</b></span> when ordering, you will need to specify the diameter of the tenon needed to hold your mill.
+
+<hr class="style1">
+
+<p>Ordering this does not include the Goniostat Base, nor the Fixed Base set.  Additionally, no pen milling components are included.
+
+<!-- ################################################### -->
+<!-- Fixed Base for Tool Holders -->
+<!-- ################################################### -->
+<table style="width: 100%;"><tr><td><hr class="style3"></td></tr></table>
+<h2 id="GoniostatFixedBase" style="margin-top: 0px; margin-bottom: 0px;">Fixed Base for Tool Holders</h2>
+<div style="float: right; width: 200px; 
+		margin-left: 0px; margin-right: 5px;
+		margin-top: 0px; margin-bottom: 5px; 
+		padding-left: 5px; padding-right: 5px; 
+		padding-top: 5px; padding-bottom: 0px; 
+		border: 1px solid darkgray; text-align: right;">
+	<a href="ShowPicture.html?ImgNm=Images/Goniostat-FixedBase.png"><img src="Images/Goniostat-FixedBase.png" alt="no image file" style="width: 100%;" /></a>
+	<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Fixed base with tool holder atop an SVD-110</i></b></p>
+</div>
+<p style="margin-top: 0px;">
+<p style="margin-top: 0;">When sharpening a fly cutter for rose engine work, there are some standard angles which get used often:  30&deg;, 60&deg;, 90&deg;, &amp; 120&deg;.  These fixed bases allow for sharpening at one of those angles without having to fiddle around with setting the fence, sharpen one side, and then swap the fence around for sharpening the other side.
+
+<p>They are particularly useful if you want to swap grinding wheels and continue to use higher and higher grits.
+
+<p>All of the tool holders outlined above can be used with any of these.
+
+<p>The instructions for the <a href="WW-RoseEngineFlyCutter-Rod.html">Rose Engine Fly Cutter, Round Rod</a> outline a setting for both <span style="font: 16px Garamond; color: #191970;"><b>&alpha;</b></span> and <span style="font: 16px Garamond; color: #191970;"><b>&beta;</b></span>.  These bases are set for the <span style="font: 16px Garamond; color: #191970;"><b>&alpha;</b></span> angles.
+
+<table style="width: 100%;  border-collapse: collapse; ">
+	<tr style="vertical-align: bottom; ">
+		<td style="width: 25%;
+			    padding-left: 5px; padding-right: 5px; 
+	    		padding-top: 5px; padding-bottom: 0px; 
+				border: 1px solid darkgray; 
+			    text-align: center;">
+			<a href="ShowPicture.html?ImgNm=Images/Goniostat-FixedBase-30.png"><img src="Images/Goniostat-FixedBase-30.png" alt="no image file" style="width: 100%;" /></a>
+			<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Fixed base for 30&deg; bevel</i></b></p>
+	    </td>
+		<td style="width: 25%;
+			    padding-left: 5px; padding-right: 5px; 
+	    		padding-top: 5px; padding-bottom: 0px; 
+				border: 1px solid darkgray; 
+			    text-align: center;">
+			<a href="ShowPicture.html?ImgNm=Images/Goniostat-FixedBase-60.png"><img src="Images/Goniostat-FixedBase-60.png" alt="no image file" style="width: 100%;" /></a>
+			<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Fixed base for 60&deg; bevel</i></b></p>
+	    </td>
+		<td style="width: 25%;
+			    padding-left: 5px; padding-right: 5px; 
+	    		padding-top: 5px; padding-bottom: 0px; 
+				border: 1px solid darkgray; 
+			    text-align: center;">
+			<a href="ShowPicture.html?ImgNm=Images/Goniostat-FixedBase-90.png"><img src="Images/Goniostat-FixedBase-90.png" alt="no image file" style="width: 100%;" /></a>
+			<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Fixed base for 90&deg; bevel</i></b></p>
+	    </td>
+		<td style="width: 25%;
+			    padding-left: 5px; padding-right: 5px; 
+	    		padding-top: 5px; padding-bottom: 0px; 
+				border: 1px solid darkgray; 
+			    text-align: center;">
+			<a href="ShowPicture.html?ImgNm=Images/Goniostat-FixedBase-120.png"><img src="Images/Goniostat-FixedBase-120.png" alt="no image file" style="width: 100%;" /></a>
+			<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>Fixed base for 120&deg; bevel</i></b></p>
+	    </td>
+		
+	</tr>
+</table>
+
+<div style="float: right; width: 250px; 
+		margin-left: 0px; margin-right: 5px;
+		margin-top: 12px; margin-bottom: 5px; 
+		padding-left: 5px; padding-right: 5px; 
+		padding-top: 5px; padding-bottom: 0px; 
+		border: 1px solid darkgray; text-align: right;">
+	<a href="ShowPicture.html?ImgNm=Images/Goniostat-SettingBeta.png"><img src="Images/Goniostat-SettingBeta.png" alt="no image file" style="width: 100%;" /></a>
+	<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px; "><b><i>75&deg; setup block for <span style="font: 14px Garamond; color: #191970;"><b><i>&beta;</i></b></span></i></b></p>
+</div>
+
+<p>A setup block used to set the fixed base at a <span style="font: 16px Garamond; color: #191970;"><b>&beta;</b></span> of 75&deg; is also provided.  
+
+<p>It is used as shown in the picture to the right, and makes setting this angle easier than using the WM-200.
+
+<hr class="style1">
+
+<p>The Tormek SVD-110 Tool Rest is needed to use this jig, but <span style="color: darkred; ">is not included with this jig</span>.  The Tool Holder Set is also not included.
+
+<hr class="style2">
+<h3 style="margin-bottom: 6px;">Want to 3D Print your Own?</h3>
+<p style="margin-top: 6px;">If you want to 3D print one of these, the plans are available at the <a href="https://sharpeninghandbook.info" target="new">Sharpening Handbook</a> in the <a href="https://sharpeninghandbook.info/indexJigs.html" target="new">jigs</a> section.  My only requirement when you do this is that you only make them for your personal use and that you not offer them for sale.
+
+
+<table style="width: 100%;"><tr><td><hr></td></tr></table>
+
+<!-- ################################################### -->
+<!-- Footer                                              -->
+<!-- ################################################### -->
+<hr>
+
+<table style="width: 100%;">
+	<tr style="vertical-align: top;">
+		<td style="width: 33%; text-align: left;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-About.html">About us</a></p>
+		</td>
+		<td style="text-align: center;">
+			<p class="TextSM" style="margin-top: 0;">Questions or comments?  Contact us at
+			<br><a href="mailto:ColvinTools@Gmail.com?Subject=General" target="new">ColvinTools@Gmail.com</a></p>
+        </td>
+		<td style="width: 33%; text-align: right;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-Disclaimers.html">Disclaimers</a></p>
+		</td>
+    </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ################################################### -->
+<!-- HTML5 Compliant                                     -->
+<!-- ################################################### -->
+
+<head>
+<title>Colvin Tools</title>
+<link rel="shortcut icon" type="image/ico" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="Images/favicon.png">
+</head>
+
+<body style="background-color: #E6E6E6; font: 16px Arial; hyphens: auto; ">
+
+<!-- ################################################### -->
+<!-- Code for Including Standard HTML files on the 	     -->
+<!-- server					                             -->
+<!-- ################################################### -->
+<script src="library.js"></script>
+
+<script>
+function includeHTML() {
+  var z, i, elmnt, file, xhttp;
+  /* Loop through a collection of all HTML elements: */
+  z = document.getElementsByTagName("*");
+  for (i = 0; i < z.length; i++) {
+    elmnt = z[i];
+    /*search for elements with a certain atrribute:*/
+    file = elmnt.getAttribute("w3-include-html");
+    if (file) {
+      /* Make an HTTP request using the attribute value as the file name: */
+      xhttp = new XMLHttpRequest();
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4) {
+          if (this.status == 200) {elmnt.innerHTML = this.responseText;}
+          if (this.status == 404) {elmnt.innerHTML = "Page not found.";}
+          /* Remove the attribute, and call this function once more: */
+          elmnt.removeAttribute("w3-include-html");
+          includeHTML();
+        }
+      }
+      xhttp.open("GET", file, true);
+      xhttp.send();
+      /* Exit the function: */
+      return;
+    }
+  }
+}
+</script> 
+
+<!-- ################################################### -->
+<!-- Standard horizontal rule definitions		  		 -->
+<div w3-include-html="include-SiteStandards.html"></div> 
+<script>
+includeHTML();
+</script>
+
+<!-- ################################################### -->
+<!-- Header                                              -->
+<!-- ################################################### -->
+
+<table style="width:100%; ">
+    <tr>
+        <td style="
+        		vertical-align: top; text-align: center;
+        		">
+            <a href="index.html"><IMG SRC="Images/CTLogo.png" alt="Colvin Tools Logo" class="Image" ></a>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<!-- ################################################### -->
+<!-- Body                                                -->
+<!-- ################################################### -->
+
+<div style="float: right; width: 350px; 
+		margin-top: 0px; margin-bottom: 5px; 
+		margin-left: 5px; margin-right: 0px; 
+		padding: 5px;
+		border: 1px solid gray; 
+		text-align: center; 
+		background-color: #E6E6E6;">
+	<a href="ShowPicture.html?ImgNm=Images-Products/Sharpening-Goniometer-Assembled.png"><img src="Images-Products/Sharpening-Goniometer-Assembled.png" style="width: 100%;" alt="no image file"></a>
+	<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px;; "><b><i>Laser Goniometer</i></b></p>
+</div>
+
+<h1>Laser Goniometer</h1>
+
+<p style="margin-top: 0;">A laser goniometer is used to identify the edge angles on a knife.
+
+<p>This tool is made as 3 pieces:
+
+	<ol>
+		<li style="margin-bottom: 12px;"><b>Scale</b>: used for reading the angles (the white part in the picture).
+		    <ul>
+		        <li style="margin-bottom: 4px;">There is a hole built into the scale for hanging the tool (e.g., on pegboard).  This is shown in the lower right part of the picture.</li>
+		    </ul>
+		</li>
+		
+		<li style="margin-bottom: 12px;"><b>Laser</b>: a strong laser (the red part in the picture).  The selected laser is actually colored black.
+		    <ul>
+		        <li style="margin-bottom: 4px;">A thumb screw holds the laser in place on the scale.</li>
+		        <li style="margin-bottom: 4px;">The laser has a rechargeable lithium ion battery, and uses a USB charger to recharge the laser&rsquo;s battery.  Such a charger is not included.</li>
+		    </ul>
+		</li>
+		
+		<li><b>Magnet Tool Holder</b>: a part which uses magnets to hold the knife being measured (the blue part in the picture). 
+		    <ul>
+		        <li style="margin-bottom: 4px;">The magnets are mounted so that they and the retaining screws&rsquo; heads are below the surface of the bracket, helping to reduce the chances for scratching the knife&rsquo;s surface.</li>
+		        
+		        <li style="margin-bottom: 4px;">Two thumb screws hold the tool holder in position against the scale, and allow it to be realigned as necessary.</li>
+		    </ul>
+        </li>
+	</ol>
+
+<h3 style="margin-bottom: 6px;">Usage Instructions</h3>
+<p style="margin-top: 6px;">Instructions for the use of this tool are available at the <a href="https://sharpeninghandbook.info" target="new">Sharpening Handbook</a> in the jigs section where it outlines the <a href="https://sharpeninghandbook.info/Jigs-LaserGoniometer.html" target="new">laser goniometer</a>.
+
+<table style="width: 100%; margin-top: 0px; margin-bottom: 0px;
+        background-color: #fadadd;">
+    <tr>
+        <td style="vertical-align: top;">
+			<div style="float: right; width: 100px; 
+					margin-top: 0px; 
+					margin-bottom: 5px; 
+					margin-left: 5px; 
+					margin-right: 0px; 
+					padding: 0px;
+					border: 0px solid gray; 
+					text-align: center; ">
+        		<img src="Images/LaserWarning1.png" style="width: 100%;" alt="no image file">	
+        		<img src="Images/LaserWarning2.png" style="width: 100%;" alt="no image file">	
+			</div>
+
+            <span style="color: red; font-size: 20px;"><b><u>CAUTION</u></b>: Lasers are not toys</span>
+
+                <ol>
+                    <li style="margin-bottom: 12px; color: red;"><span style="color: red;"><b>Do not point any laser toward a person&rsquo;s eye or a pet&rsquo;s eye.</b>  This laser has a very real risk of causing eye damage within a very short time. Staring into such a beam for several seconds is likely to cause damage to the eye.</span></li>
+        
+                    <li style="margin-bottom: 12px; color: red;"><span style="color: red;"><b>Do not point any laser toward civil or military aviation.</b>  This can cause temporary blindness in the aviators, and is illegal in most locations.</span></li>
+                    
+                    <li style="margin-bottom: 12px; color: red;"><span style="color: red; "><b>Do not point a laser toward a person&rsquo;s body.</b>  Pointing a laser at a person&rsquo;s body could be perceived by that person as coming from a weapon&rsquo;s laser sighting system. That person may be armed and fire their weapon at you.</span></li>
+                </ol>
+        </td>
+    </tr>
+</table>
+
+<h3 style="margin-bottom: 6px;">Accuracy?</h3>
+<p style="margin-top: 6px;">My testing has shown this to be accurate to 1&deg;, and possibly &frac12;&deg;.
+
+<hr class="style2">
+
+<!-- ################################################### -->
+<!-- Price List                                          -->
+<!-- ################################################### -->
+<h2 style="margin-bottom: 0px;">Pricing and Notes</h2>
+
+<table style="width: 300px; float: right;
+        border-collapse: collapse; 
+        margin-top: 0px; margin-bottom: 5px;
+        margin-left: 5px; margin-right: 0px;
+        ">
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td colspan=2 style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price List</b></p>
+        </td>
+    </tr>
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td  style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Item</b></p>
+        </td>
+        <td style="width: 55px; 
+        		text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price</b></p>
+       	</td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            Scale with Laser
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; 45
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            Magnetic Tool Holder
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; 10
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	">
+        <td colspan=2>
+            
+        </td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            Both Parts as a Set
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; 50
+        </td>
+    </tr>
+</table>
+
+<p style="margin-top: 0px;">This jig is mostly 3D-printed as this allows me to keep the cost down.
+
+<h4 style="margin-bottom: 0px;">Scale</h4>
+<p style="margin-top: 0px;">The scale is 3D-printed in a light color so that the laser light will show well:  I usually use white.  Other colors may be available.  If you have a preference, please let me know when you order it.
+
+<p>The scale comes with a laser.  This way I can confirm that it fits into the scale and works as expected.  This quality control step is performed before shipping to ensure you get a tool which works when you open the box.
+
+<p>The laser uses a typical USB charger, but <u>the laser does not come with such a charger</u>.
+
+<h4 style="margin-bottom: 0px;">Magnetic Tool Holder</h4>
+<p style="margin-top: 0px;">The magnetic tool holder can be any color, but I recommend it be a darker color:  I typically use either black or blue. Other colors may be available.  If you have a preference, please let me know when you order it.
+
+<h4 style="margin-bottom: 0px;">Other Notes</h4>
+<p style="margin-top: 0px;">Prices shown do not include taxes nor shipping.  Shipping is usually via the U.S. Postal Service using a flat rate medium box.
+
+<p>To order one, please send an eMail to <a href="mailto:ColvinTools@Gmail.com?Subject=Order" target="new">ColvinTools@Gmail.com</a>.
+
+<hr class="style2">
+<h3 style="margin-bottom: 6px;">Want to 3D Print your Own?</h3>
+<p style="margin-top: 6px;">If you want to 3D print one of these, the plans are available at the <a href="https://sharpeninghandbook.info" target="new">Sharpening Handbook</a> in the <a href="https://sharpeninghandbook.info/indexJigs.html" target="new">jigs</a> section where it outlines the <a href="https://sharpeninghandbook.info/Jigs-LaserGoniometer.html" target="new">laser goniometer</a>.  My only requirement when you do this is that you only make them for your personal use and that you not offer them for sale.
+
+<!-- ################################################### -->
+<!-- Footer                                              -->
+<!-- ################################################### -->
+<hr>
+
+<table style="width: 100%;">
+	<tr style="vertical-align: top;">
+		<td style="width: 33%; text-align: left;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-About.html">About us</a></p>
+		</td>
+		<td style="text-align: center;">
+			<p class="TextSM" style="margin-top: 0;">Questions or comments?  Contact us at
+			<br><a href="mailto:ColvinTools@Gmail.com?Subject=General" target="new">ColvinTools@Gmail.com</a></p>
+        </td>
+		<td style="width: 33%; text-align: right;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-Disclaimers.html">Disclaimers</a></p>
+		</td>
+    </tr>
+</table>
+</body>
+</html>

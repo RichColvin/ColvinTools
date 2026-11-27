@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- ################################################### -->
+<!-- HTML5 Compliant                                     -->
+<!-- ################################################### -->
+
+<head>
+<title>Colvin Tools</title>
+<link rel="shortcut icon" type="image/ico" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="Images/favicon.png">
+</head>
+
+<body style="background-color: #E6E6E6; font: 16px Arial; hyphens: auto; ">
+
+<!-- ################################################### -->
+<!-- Code for Including Standard HTML files on the 	     -->
+<!-- server					                             -->
+<!-- ################################################### -->
+<script src="library.js"></script>
+
+<script>
+function includeHTML() {
+  var z, i, elmnt, file, xhttp;
+  /* Loop through a collection of all HTML elements: */
+  z = document.getElementsByTagName("*");
+  for (i = 0; i < z.length; i++) {
+    elmnt = z[i];
+    /*search for elements with a certain atrribute:*/
+    file = elmnt.getAttribute("w3-include-html");
+    if (file) {
+      /* Make an HTTP request using the attribute value as the file name: */
+      xhttp = new XMLHttpRequest();
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4) {
+          if (this.status == 200) {elmnt.innerHTML = this.responseText;}
+          if (this.status == 404) {elmnt.innerHTML = "Page not found.";}
+          /* Remove the attribute, and call this function once more: */
+          elmnt.removeAttribute("w3-include-html");
+          includeHTML();
+        }
+      }
+      xhttp.open("GET", file, true);
+      xhttp.send();
+      /* Exit the function: */
+      return;
+    }
+  }
+}
+</script> 
+
+<!-- ################################################### -->
+<!-- Standard horizontal rule definitions		  		 -->
+<div w3-include-html="include-SiteStandards.html"></div> 
+<script>
+includeHTML();
+</script>
+
+<!-- ################################################### -->
+<!-- Header                                              -->
+<!-- ################################################### -->
+
+<table style="width:100%; ">
+    <tr>
+        <td style="
+        		vertical-align: top; text-align: center;
+        		">
+            <a href="index.html"><IMG SRC="Images/CTLogo.png" alt="Colvin Tools Logo" class="Image" ></a>
+        </td>
+    </tr>
+</table>
+
+<hr>
+
+<!-- ################################################### -->
+<!-- Body                                                -->
+<!-- ################################################### -->
+
+<div style="float: right; width: 400px; 
+		margin-top: 0px; margin-bottom: 5px; 
+		margin-left: 5px; margin-right: 0px; 
+		padding: 5px;
+		border: 1px solid gray; 
+		text-align: center; 
+		background-color: #E6E6E6;">
+	<a href="ShowPicture.html?ImgNm=Images-Products/Beekeeping-SuperFrameSeparator2.png"><img src="Images-Products/Beekeeping-SuperFrameSeparator2.png" style="width: 100%;" alt="no image file"></a>
+	<p style="margin-bottom: 0; margin-left: -2px; text-align: left; font-size: 13px;; "><b><i>Frame Separator</i></b></p>
+</div>
+
+<h1>Frame Separator for 5-Frame Supers</h1>
+<p style="margin-top: 0;">This tool is used with 5-frame supers to separate the frames for maximum space between them.  The intent is to urge the bees to pull the comb out further, storing more honey and making the harvesting of honey easier.
+
+<!-- ################################################### -->
+<!-- Price List                                          -->
+<!-- ################################################### -->
+<table style="width: 300px; float: left;   border-collapse: collapse; margin-right: 5px; margin-top: 0;">
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td colspan=2 style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price List</b></p>
+        </td>
+    </tr>
+    <tr style="vertical-align: bottom; 
+            	background-color: moccasin; 
+                ">
+        <td  style="text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Item</b></p>
+        </td>
+        <td style="width: 55px; 
+        		text-align: center; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+        	<p class="TextTableHdrNorm"><b>Price</b></p>
+       	</td>
+    </tr>
+
+    <tr style="vertical-align: top; 
+            	background-color: white; 
+                ">
+        <td style="text-align: left; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            Frame Separator (pair of 2)
+        </td>
+        <td style="text-align: right; 
+            	border-color: black; 
+                border-style: solid;
+ 		        border-top-width: medium; 
+        		border-bottom-width: medium; 
+		        border-left-width: medium; 
+        		border-right-width: medium; 
+                ">
+            $ &nbsp; 15
+        </td>
+    </tr>
+</table>
+
+<p>These tools are sold as a pair to make it easier for the apiarist to separate both ends of the frames simultaneously.  The tools are 3D-printed as this allows me to keep the cost down.
+
+<p>Price shown does not include taxes nor shipping.
+
+<p>To order a set, please send an eMail to <a href="mailto:ColvinTools@Gmail.com?Subject=Order" target="new">ColvinTools@Gmail.com</a>.
+
+<!-- ################################################### -->
+<!-- Footer                                              -->
+<!-- ################################################### -->
+<table style="width: 100%;">
+	<tr style="vertical-align: top;">
+		<td colspan=3 style="text-align: left;">
+			<hr>
+		</td>
+    </tr>
+
+	<tr style="vertical-align: top;">
+		<td style="width: 33%; text-align: left;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-About.html">About us</a></p>
+		</td>
+		<td style="text-align: center;">
+			<p class="TextSM" style="margin-top: 0;">Questions or comments?  Contact us at
+			<br><a href="mailto:ColvinTools@Gmail.com?Subject=General" target="new">ColvinTools@Gmail.com</a></p>
+        </td>
+		<td style="width: 33%; text-align: right;">
+			<p class="TextSM" style="margin-top: 0;"><a href="index-Disclaimers.html">Disclaimers</a></p>
+		</td>
+    </tr>
+</table>
+</body>
+</html>
